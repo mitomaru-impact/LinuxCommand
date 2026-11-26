@@ -1,0 +1,1 @@
+cut -c 1-11 access.log | sort | uniq -c

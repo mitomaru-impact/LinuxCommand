@@ -1,0 +1,90 @@
+=== ./XX/answer ===
+total 24
+-rw-r--r--. 1 ec2-user ec2-user 288 Nov  5 15:56 1.txt
+-rw-r--r--. 1 ec2-user ec2-user 332 Nov  5 15:57 2.txt
+-rw-r--r--. 1 ec2-user ec2-user  88 Nov  5 15:57 3.txt
+-rw-r--r--. 1 ec2-user ec2-user 280 Nov  5 15:59 4.txt
+-rw-r--r--. 1 ec2-user ec2-user 124 Nov  5 15:58 5.txt
+-rw-r--r--. 1 ec2-user ec2-user 206 Nov  5 16:01 6.txt
+
+=== ./{出席番号}/answer ===
+total 0
+
+=== ./{2606090018}/answer ===
+total 0
+
+=== ./2606090009/answer ===
+total 0
+
+=== ./2606090016/answer ===
+total 0
+
+=== ./2606090012/answer ===
+total 0
+
+=== ./2606090018/answer ===
+total 0
+
+=== ./2606090010/answer ===
+total 0
+
+=== ./2606090015/answer ===
+total 0
+
+=== ./2606090006/answer ===
+total 0
+
+=== ./2606090014/answer ===
+total 0
+
+=== ./2606090013/answer ===
+total 44
+-rw-r--r--. 1 ec2-user ec2-user   6 Nov 12 13:58 1.txt
+-rw-r--r--. 1 ec2-user ec2-user 104 Nov 12 15:46 10.txt
+-rw-r--r--. 1 ec2-user ec2-user  53 Nov 12 15:54 11.txt
+-rw-r--r--. 1 ec2-user ec2-user  25 Nov 12 14:10 2.txt
+-rw-r--r--. 1 ec2-user ec2-user  17 Nov 12 14:16 3.txt
+-rw-r--r--. 1 ec2-user ec2-user  44 Nov 12 14:22 4.txt
+-rw-r--r--. 1 ec2-user ec2-user  21 Nov 12 14:26 5.txt
+-rw-r--r--. 1 ec2-user ec2-user  29 Nov 12 14:32 6.txt
+-rw-r--r--. 1 ec2-user ec2-user  36 Nov 12 14:36 7.txt
+-rw-r--r--. 1 ec2-user ec2-user  88 Nov 12 15:08 8.txt
+-rw-r--r--. 1 ec2-user ec2-user 112 Nov 12 15:24 9.txt
+
+=== ./2606090011/answer ===
+total 0
+
+=== ./2606090019/answer ===
+total 0
+
+=== ./2606090001/answer ===
+total 0
+
+=== ./2606090022/answer ===
+total 0
+
+=== ./22060008/answer ===
+total 0
+
+=== ./2606090003/answer ===
+total 0
+
+=== ./2606090005/answer ===
+total 0
+
+=== ./2606090021/answer ===
+total 0
+
+=== ./2606090008/answer ===
+total 40
+-rw-r--r--. 1 ec2-user ec2-user  6 Nov 12 13:58 1.txt
+-rw-r--r--. 1 ec2-user ec2-user 34 Nov 12 15:55 10.txt
+-rw-r--r--. 1 ec2-user ec2-user 24 Nov 12 14:14 2.txt
+-rw-r--r--. 1 ec2-user ec2-user 22 Nov 12 14:17 3.txt
+-rw-r--r--. 1 ec2-user ec2-user 50 Nov 12 14:21 4.txt
+-rw-r--r--. 1 ec2-user ec2-user 32 Nov 12 14:28 5.txt
+-rw-r--r--. 1 ec2-user ec2-user 34 Nov 12 14:38 6.txt
+-rw-r--r--. 1 ec2-user ec2-user 41 Nov 12 14:55 7.txt
+-rw-r--r--. 1 ec2-user ec2-user 32 Nov 12 15:16 8.txt
+-rw-r--r--. 1 ec2-user ec2-user 52 Nov 12 15:32 9.txt
+

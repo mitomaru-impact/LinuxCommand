@@ -1,0 +1,12 @@
+=== ./{出席番号}/project/answer ===
+total 0
+
+=== ./2606090014/project/answer ===
+total 0
+
+=== ./2606090008/project/answer ===
+total 0
+
+=== ./XX/project/answer ===
+total 0
+
