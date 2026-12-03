@@ -1,0 +1,5 @@
+実行コマンド
+chmod 600 data/file1.txt
+ls -l data/file1.txt
+出力結果
+-rw-------. 1 ec2-user ec2-user 7 Nov  5 16:03 data/file1.txt

@@ -1,0 +1,5 @@
+実行コマンド
+grep -E '(404|500)$' logs/access.log
+出力結果
+192.168.0.2 GET /about.html 404
+192.168.0.3 GET /index.html 500

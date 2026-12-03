@@ -1,0 +1,15 @@
+【問題10】appleをpineappleに置換し、新しいファイルに保存する。
+
+実行コマンド：
+sed 's/apple/pineapple/g' fruits.csv > new_fruits.csv
+
+確認コマンド：
+cat new_fruits.csv
+
+出力結果：
+name,price,qty
+pineapple,120,10
+banana,80,25
+orange,100,0
+grape,300,5
+melon,800,2

@@ -1,0 +1,6 @@
+実行コマンド
+find data -type f -name "*.txt"
+出力結果
+data/file1.txt
+data/file2.txt
+data/file3.txt

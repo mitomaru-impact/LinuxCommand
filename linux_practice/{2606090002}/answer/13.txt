@@ -1,0 +1,10 @@
+【問題13】file1.txtの権限を所有者のみ読み書き可能に変更する。
+
+実行コマンド：
+chmod 600 file1.txt
+
+確認コマンド：
+ls -l file1.txt
+
+出力結果：
+-rw-------. 1 ec2-user ec2-user 7 Dec 3 14:28 file1.txt

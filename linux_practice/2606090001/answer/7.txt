@@ -1,0 +1,3 @@
+実行コマンド
+grep 'POST' logs/access.log > logs/post.log
+grep 'GET /admin' logs/access.log >> logs/post.log

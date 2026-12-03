@@ -1,0 +1,11 @@
+実行コマンド
+ls -la data
+出力結果
+total 20
+drwxr-xr-x. 2 ec2-user ec2-user 90 Nov  5 16:03 .
+drwxr-xr-x. 6 ec2-user ec2-user 58 Nov  5 16:03 ..
+-rw-r--r--. 1 ec2-user ec2-user 11 Nov  5 16:03 .secret
+-rw-r--r--. 1 ec2-user ec2-user  7 Nov  5 16:03 file1.txt
+-rw-r--r--. 1 ec2-user ec2-user  7 Nov  5 16:03 file2.txt
+-rw-r--r--. 1 ec2-user ec2-user  7 Nov  5 16:03 file3.txt
+-rw-r--r--. 1 ec2-user ec2-user 78 Nov  5 16:03 fruits.csv

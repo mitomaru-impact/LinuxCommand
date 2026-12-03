@@ -1,0 +1,9 @@
+【問題5】data以下から拡張子が.txtのファイルを検索する。
+
+実行コマンド：
+find . -name "*.txt"
+
+出力結果：
+./file1.txt
+./file2.txt
+./file3.txt

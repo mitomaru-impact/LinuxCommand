@@ -1,0 +1,7 @@
+【問題9】fruits.csvのprice列の合計を計算する。
+
+実行コマンド：
+awk -F',' 'NR>1 {sum+=$2} END {print sum}' fruits.csv
+
+出力結果：
+1400

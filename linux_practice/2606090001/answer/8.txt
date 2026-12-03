@@ -1,0 +1,4 @@
+実行コマンド
+awk -F',' 'NR>1 && $3==0 {print}' data/fruits.csv
+出力結果
+orange,100,0

@@ -1,0 +1,8 @@
+【問題3】
+access.logの行数を表示
+
+【実行コマンド】
+cp data/file*.txt backup/
+
+【実行結果】
+8 logs/access.log

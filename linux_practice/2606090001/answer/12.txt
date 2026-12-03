@@ -1,0 +1,7 @@
+実行コマンド
+awk '$NF != 200 {print$3}' logs/access.log | sort -u
+出力結果
+/about.html
+/admin
+/index.html
+/login

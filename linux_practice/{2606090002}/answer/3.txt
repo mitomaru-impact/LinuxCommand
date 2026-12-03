@@ -1,0 +1,7 @@
+【問題3】access.logの行数を表示する。
+
+実行コマンド：
+wc -l ../logs/access.log
+
+出力結果：
+8 ../logs/access.log

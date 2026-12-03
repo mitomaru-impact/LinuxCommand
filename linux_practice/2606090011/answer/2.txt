@@ -1,0 +1,8 @@
+【問題2】
+file1.txt〜file3.txtをbackupにコピー
+
+【実行コマンド】
+cp data/file*.txt backup/
+
+【実行結果】
+

@@ -1,0 +1,8 @@
+【問題10】
+appleをpineappleに置換して別ファイルに保存
+
+【実行コマンド】
+sed 's/apple/pineapple/g' data/fruits.csv > data/new_fruits.csv
+
+【実行結果】
+

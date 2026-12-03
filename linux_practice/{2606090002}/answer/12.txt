@@ -1,0 +1,10 @@
+【問題12】ステータスが200以外のアクセスについて、リクエストされたパスを重複なしで表示する。
+
+実行コマンド：
+grep -v ' 200$' ../logs/access.log | awk '{print $3}' | sort -u
+
+出力結果：
+/about.html
+/admin
+/index.html
+/login

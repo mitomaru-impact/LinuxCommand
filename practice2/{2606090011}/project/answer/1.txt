@@ -1,0 +1,21 @@
+【問題1】
+
+ブレース展開を使って、report/2026/01、report/2026/02、report/2026/03 を1コマンドで作成し、ls -R report で確認する。
+
+【実行コマンド】
+
+mkdir -p report/2026/{01,02,03}
+ls -R report
+
+【実行結果】
+report:
+2026
+
+report/2026:
+01  02  03
+
+report/2026/01:
+
+report/2026/02:
+
+report/2026/03:

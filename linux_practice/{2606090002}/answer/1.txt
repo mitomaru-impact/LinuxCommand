@@ -1,0 +1,23 @@
+【問題1】dataディレクトリ内の隠しファイルを含むすべてのファイルを詳細表示する。
+
+実行コマンド：
+ls -a
+ls -al
+
+出力結果：
+.
+..
+.secret
+file1.txt
+file2.txt
+file3.txt
+fruits.csv
+
+total 20
+drwxr-xr-x. 2 ec2-user ec2-user 90 Dec 3 14:29 .
+drwxr-xr-x. 6 ec2-user ec2-user 58 Dec 3 14:28 ..
+-rw-r--r--. 1 ec2-user ec2-user 11 Dec 3 14:29 .secret
+-rw-r--r--. 1 ec2-user ec2-user  7 Dec 3 14:28 file1.txt
+-rw-r--r--. 1 ec2-user ec2-user  7 Dec 3 14:28 file2.txt
+-rw-r--r--. 1 ec2-user ec2-user  7 Dec 3 14:28 file3.txt
+-rw-r--r--. 1 ec2-user ec2-user 78 Dec 3 14:29 fruits.csv

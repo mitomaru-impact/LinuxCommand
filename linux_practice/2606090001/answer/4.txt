@@ -1,0 +1,11 @@
+実行コマンド
+head -n 3 logs/access.log
+tail -n 2 logs/access.log
+出力結果
+先頭
+192.168.0.1 GET /index.html 200
+192.168.0.2 GET /about.html 404
+192.168.0.1 POST /login 200
+末尾
+192.168.0.4 GET /about.html 200
+192.168.0.3 POST /login 401

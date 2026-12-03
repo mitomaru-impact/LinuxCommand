@@ -1,0 +1,15 @@
+【問題2】file1.txtからfile3.txtをワイルドカードを使ってbackupにコピーする。
+
+実行コマンド：
+cp file*.txt ../backup/
+
+出力結果：
+コマンド実行後、エラーは表示されなかった。
+
+確認コマンド：
+ls -l ../backup/
+
+確認結果：
+-rw-r--r--. 1 ec2-user ec2-user 7 Dec 3 14:36 file1.txt
+-rw-r--r--. 1 ec2-user ec2-user 7 Dec 3 14:36 file2.txt
+-rw-r--r--. 1 ec2-user ec2-user 7 Dec 3 14:36 file3.txt

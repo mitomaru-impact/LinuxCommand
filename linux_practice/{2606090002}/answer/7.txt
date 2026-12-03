@@ -1,0 +1,14 @@
+【問題7】POSTの行をpost.logに保存し、GET /adminの行を追記する。
+
+実行コマンド：
+grep 'POST' ../logs/access.log > ../logs/post.log
+
+grep 'GET /admin' ../logs/access.log >> ../logs/post.log
+
+確認コマンド：
+cat ../logs/post.log
+
+出力結果：
+192.168.0.1 POST /login 200
+192.168.0.3 POST /login 401
+192.168.0.1 GET /admin 403

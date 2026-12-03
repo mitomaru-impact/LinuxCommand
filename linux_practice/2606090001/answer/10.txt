@@ -1,0 +1,2 @@
+実行コマンド
+sed 's/apple/pineapple/' data/fruits.csv > data/new_fruits.csv

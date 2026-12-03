@@ -1,0 +1,4 @@
+実行コマンド
+awk -F',' 'NR>1 {sum += $2} END {print sum}' data/fruits.csv
+出力結果
+1400

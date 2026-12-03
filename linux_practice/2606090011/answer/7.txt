@@ -1,0 +1,8 @@
+【問題7】
+POSTの行をpost.logに保存し、GET /adminを追記
+
+【実行コマンド】
+grep 'POST' logs/access.log > logs/post.log
+grep 'GET /admin' logs/access.log >> logs/post.log
+
+【実行結果】

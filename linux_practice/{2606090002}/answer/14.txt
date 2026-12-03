@@ -1,0 +1,42 @@
+【問題14】dataディレクトリを圧縮し、/tmp/restoreに展開する。
+
+実行コマンド：
+tar -czvf ../backup/data.tar.gz .
+
+出力結果：
+./
+./file1.txt
+./file2.txt
+./file3.txt
+./.secret
+./fruits.csv
+./new_fruits.csv
+
+実行コマンド：
+mkdir -p /tmp/restore
+
+実行コマンド：
+tar -xzvf ../backup/data.tar.gz -C /tmp/restore
+
+出力結果：
+./
+./file1.txt
+./file2.txt
+./file3.txt
+./.secret
+./fruits.csv
+./new_fruits.csv
+
+確認コマンド：
+ls -la /tmp/restore
+
+出力結果：
+.secret
+data
+file1.txt
+file2.txt
+file3.txt
+fruits.csv
+new_fruits.csv
+
+以上で圧縮と展開を確認した。

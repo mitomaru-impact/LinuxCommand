@@ -1,0 +1,9 @@
+【問題13】
+file1.txtを所有者のみ読み書き可能に変更
+
+【実行コマンド】
+chmod 600 data/file1.txt
+ls -l data/file1.txt
+
+【実行結果】
+-rw------- 1 ec2-user ec2-user ... data/file1.txt
