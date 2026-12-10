@@ -1,0 +1,8 @@
+実行コマンド
+MY_NAME=Alice
+bash -c 'echo $MY_NAME'
+
+export MY_NAME=Alice
+bash -c 'echo $MY_NAME'
+出力結果
+Alice

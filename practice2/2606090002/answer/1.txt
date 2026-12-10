@@ -1,0 +1,16 @@
+【問題1】ディレクトリの作成
+
+実行コマンド：
+mkdir -p report/2026/{01,02,03}
+ls -R report
+
+実行結果：
+report:
+2026
+
+report/2026:
+01  02  03
+
+report/2026/01:
+report/2026/02:
+report/2026/03:

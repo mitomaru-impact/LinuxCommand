@@ -1,0 +1,18 @@
+【問題15】
+sleep 300をバックグラウンドで起動し、jobsとpsで確認してからkillで終了させる。終了後、もう一度jobsで消えたことを確認する。
+
+【実行コマンド】
+sleep 300 &
+PID=$!
+jobs
+ps -p "$PID" -o pid,stat,cmd
+kill "$PID"
+wait "$PID" 2>/dev/null
+jobs
+
+【実行結果】
+[1] 1342985
+[1]+  Running                 sleep 300 &
+    PID STAT CMD
+1342985 S    sleep 300
+[1]+  Running                 sleep 300 &  (wd: ~/practice2/{2606090011}/project/answer)

@@ -1,0 +1,6 @@
+実行コマンド
+sort -k2,2nr scores.txt | head -n 3
+出力結果
+carol 92
+eve 88
+alice 80

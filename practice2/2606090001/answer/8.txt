@@ -1,0 +1,5 @@
+実行コマンド
+cat project/docs/readme.txt | tr 'a-z' 'A-Z'
+出力結果
+HELLO WORLD
+LINUX IS FUN

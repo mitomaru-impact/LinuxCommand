@@ -1,0 +1,11 @@
+【問題3】シンボリックリンクの作成
+
+実行コマンド：
+ln -s project/docs/readme.txt readme_link
+ls -l readme_link
+cat readme_link
+
+実行結果：
+lrwxrwxrwx. 1 ec2-user ec2-user 23 Dec 10 13:33 readme_link -> project/docs/readme.txt
+Hello World
+Linux is fun

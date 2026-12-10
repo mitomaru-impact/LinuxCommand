@@ -1,0 +1,7 @@
+実行コマンド
+find project/src -type f -name "*.py" | xargs wc -l
+出力結果
+  3 project/src/main.py
+  3 project/src/util.py
+  1 project/src/test_main.py
+  7 total

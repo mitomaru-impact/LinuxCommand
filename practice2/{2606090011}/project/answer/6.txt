@@ -1,0 +1,9 @@
+【問題6】
+project/src 以下を再帰的に検索し、TODOを含む行をファイル名と行番号付きで表示する。
+
+【実行コマンド】
+grep -rn "TODO" project/src
+
+【実行結果】
+project/src/main.py:3:# TODO: fix bug
+project/src/util.py:1:# TODO: refactor

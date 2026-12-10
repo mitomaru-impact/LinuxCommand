@@ -1,0 +1,7 @@
+実行コマンド
+ln -s project/docs/readme.txt readme_link
+ls -l readme_link
+cat readme_link
+出力結果
+Hello World
+Linux is fun

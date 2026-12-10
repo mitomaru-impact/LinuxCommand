@@ -1,0 +1,14 @@
+実行コマンド
+ls nothing 2> error.txt
+cat error.txt
+
+(ls project; ls nothing) > all.txt 2>&1
+cat all.txt
+出力結果
+ls: cannot access 'nothing': No such file or directory
+
+answer
+docs
+src
+tmp
+ls: cannot access 'nothing': No such file or directory

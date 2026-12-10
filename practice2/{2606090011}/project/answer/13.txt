@@ -1,0 +1,11 @@
+【問題13】
+環境変数MY_NAMEをexportなしで設定したときと、exportありで設定したときで、子プロセスの表示結果を比較する。
+
+【実行コマンド】
+MY_NAME="Alice"
+bash -c 'echo $MY_NAME'
+export MY_NAME
+bash -c 'echo $MY_NAME'
+
+【実行結果】
+Alice

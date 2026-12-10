@@ -1,0 +1,18 @@
+【問題15】バックグラウンドプロセスの操作
+
+実行コマンド：
+sleep 300 &
+jobs
+ps -p $!
+kill %1
+wait %1 2>/dev/null
+jobs
+
+実行結果：
+[1] 1656449
+[1]+ Running sleep 300 &
+PID TTY TIME CMD
+1656449 pts/3 00:00:00 sleep
+
+killでプロセスを終了した。
+最後のjobsでは実行中のジョブは表示されなかった。

@@ -1,0 +1,5 @@
+実行コマンド
+grep -rn "TODO" project/src
+出力結果
+project/src/main.py:3:# TODO: fix bug
+project/src/util.py:1:# TODO: refactor

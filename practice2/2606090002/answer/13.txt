@@ -1,0 +1,13 @@
+【問題13】環境変数とexportの違い
+
+実行コマンド：
+MY_NAME=Alice
+bash -c 'echo $MY_NAME'
+
+export MY_NAME=Alice
+bash -c 'echo $MY_NAME'
+
+実行結果：
+1回目：何も表示されない
+2回目：
+Alice

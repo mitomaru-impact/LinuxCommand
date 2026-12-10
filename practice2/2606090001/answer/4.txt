@@ -1,0 +1,4 @@
+実行コマンド
+find project/tmp -type f -size +50k
+出力結果
+project/tmp/big.dat

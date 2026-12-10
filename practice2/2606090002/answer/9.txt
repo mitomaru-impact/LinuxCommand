@@ -1,0 +1,9 @@
+【問題9】点数の高い順に上位3人を表示
+
+実行コマンド：
+sort -k2,2nr scores.txt | head -n 3
+
+実行結果：
+carol 92
+eve 88
+alice 80

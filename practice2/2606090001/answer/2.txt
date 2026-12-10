@@ -1,0 +1,5 @@
+実行コマンド
+mv project/src/test.py project/src/test_main.py
+ls project/src
+出力結果
+main.py  test_main.py  util.py

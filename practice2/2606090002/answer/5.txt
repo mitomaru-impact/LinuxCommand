@@ -1,0 +1,8 @@
+【問題5】空の.logファイルの削除
+
+実行コマンド：
+find project/tmp -type f -name "*.log" -size 0 -delete
+ls project/tmp
+
+実行結果：
+big.dat  c.log  small.dat

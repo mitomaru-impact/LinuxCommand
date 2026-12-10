@@ -1,0 +1,7 @@
+【問題2】
+project/src/test.py を test_main.py に名前変更する。
+
+【実行コマンド】
+mv project/src/test.py project/src/test_main.py
+
+【実行結果】

@@ -1,0 +1,8 @@
+【問題7】TODOを含むファイル名の表示
+
+実行コマンド：
+grep -rl "TODO" project/src
+
+実行結果：
+project/src/main.py
+project/src/util.py

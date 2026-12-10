@@ -1,0 +1,12 @@
+【問題5】
+project/tmp 内の、空の（0バイトの）.logファイルだけを削除する。削除後、c.logが残っていることを確認する。
+
+【実行コマンド】
+find project/tmp -type f -name "*.log" -size 0 -delete
+ls -l project/tmp
+
+【実行結果】
+total 108
+-rw-r--r--. 1 ec2-user ec2-user 102400 Dec  3 15:50 big.dat
+-rw-r--r--. 1 ec2-user ec2-user      6 Dec  3 15:50 c.log
+-rw-r--r--. 1 ec2-user ec2-user      6 Dec  3 15:50 small.dat

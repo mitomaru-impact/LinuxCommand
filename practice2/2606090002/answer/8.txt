@@ -1,0 +1,8 @@
+【問題8】英小文字を大文字に変換
+
+実行コマンド：
+cat project/docs/readme.txt | tr 'a-z' 'A-Z'
+
+実行結果：
+HELLO WORLD
+LINUX IS FUN

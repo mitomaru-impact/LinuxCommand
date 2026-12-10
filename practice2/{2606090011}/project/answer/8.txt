@@ -1,0 +1,9 @@
+【問題8】
+project/docs/readme.txt の内容をすべて大文字に変換して表示する。
+
+【実行コマンド】
+cat project/docs/readme.txt | tr 'a-z' 'A-Z'
+
+【実行結果】
+HELLO WORLD
+LINUX IS FUN

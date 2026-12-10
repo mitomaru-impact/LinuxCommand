@@ -1,0 +1,12 @@
+【問題10】ファイルの違いを表示
+
+実行コマンド：
+diff project/docs/memo_old.txt project/docs/memo_new.txt
+
+実行結果：
+2c2
+< banana
+---
+> blueberry
+3a4
+> date

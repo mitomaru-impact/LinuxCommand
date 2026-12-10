@@ -1,0 +1,11 @@
+【問題14】.bakを付けてファイルをコピー
+
+実行コマンド：
+for file in project/src/*.py
+do
+    cp "$file" "$file.bak"
+done
+ls project/src
+
+実行結果：
+main.py  main.py.bak  test_main.py  test_main.py.bak  util.py  util.py.bak

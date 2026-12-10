@@ -1,0 +1,13 @@
+【問題10】
+memo_old.txt と memo_new.txt の違いをdiffで表示する。
+
+【実行コマンド】
+diff project/docs/memo_old.txt project/docs/memo_new.txt
+
+【実行結果】
+2c2
+< banana
+---
+> blueberry
+3a4
+> date

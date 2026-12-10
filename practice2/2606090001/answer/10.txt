@@ -1,0 +1,9 @@
+実行コマンド
+diff project/docs/memo_old.txt project/docs/memo_new.txt
+出力結果
+2c2
+< banana
+---
+> blueberry
+3a4
+> date

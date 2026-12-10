@@ -1,0 +1,21 @@
+実行コマンド
+sleep 300 &
+
+jobs
+
+ps
+
+kill %1
+
+jobs
+出力結果
+[1] 1658186
+
+[1]+  Running                 sleep 300 &
+
+    PID TTY          TIME CMD
+1656199 pts/0    00:00:00 bash
+1658186 pts/0    00:00:00 sleep
+1658188 pts/0    00:00:00 ps
+
+[1]+  Terminated              sleep 300

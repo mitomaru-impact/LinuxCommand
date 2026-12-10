@@ -1,4 +1,5 @@
 === ./XX/answer ===
+./XX/answer:
 total 24
 -rw-r--r--. 1 ec2-user ec2-user 288 Nov  5 15:56 1.txt
 -rw-r--r--. 1 ec2-user ec2-user 332 Nov  5 15:57 2.txt
@@ -8,36 +9,47 @@ total 24
 -rw-r--r--. 1 ec2-user ec2-user 206 Nov  5 16:01 6.txt
 
 === ./{出席番号}/answer ===
+./{出席番号}/answer:
 total 0
 
 === ./{2606090018}/answer ===
+./{2606090018}/answer:
 total 0
 
 === ./2606090009/answer ===
+./2606090009/answer:
 total 0
 
 === ./2606090016/answer ===
+./2606090016/answer:
 total 0
 
 === ./2606090012/answer ===
+./2606090012/answer:
 total 0
 
 === ./2606090018/answer ===
+./2606090018/answer:
 total 0
 
 === ./2606090010/answer ===
+./2606090010/answer:
 total 0
 
 === ./2606090015/answer ===
+./2606090015/answer:
 total 0
 
 === ./2606090006/answer ===
+./2606090006/answer:
 total 0
 
 === ./2606090014/answer ===
+./2606090014/answer:
 total 0
 
 === ./2606090013/answer ===
+./2606090013/answer:
 total 44
 -rw-r--r--. 1 ec2-user ec2-user   6 Nov 12 13:58 1.txt
 -rw-r--r--. 1 ec2-user ec2-user 104 Nov 12 15:46 10.txt
@@ -52,33 +64,72 @@ total 44
 -rw-r--r--. 1 ec2-user ec2-user 112 Nov 12 15:24 9.txt
 
 === ./2606090011/answer ===
-total 0
+./2606090011/answer:
+total 56
+-rw-r--r--. 1 ec2-user ec2-user 575 Dec  3 15:15 1.txt
+-rw-r--r--. 1 ec2-user ec2-user 183 Dec  3 15:39 10.txt
+-rw-r--r--. 1 ec2-user ec2-user 262 Dec  3 15:39 11.txt
+-rw-r--r--. 1 ec2-user ec2-user 249 Dec  3 15:40 12.txt
+-rw-r--r--. 1 ec2-user ec2-user 212 Dec  3 15:40 13.txt
+-rw-r--r--. 1 ec2-user ec2-user 924 Dec  3 15:41 14.txt
+-rw-r--r--. 1 ec2-user ec2-user 130 Dec  3 15:23 2.txt
+-rw-r--r--. 1 ec2-user ec2-user 133 Dec  3 15:36 3.txt
+-rw-r--r--. 1 ec2-user ec2-user 311 Dec  3 15:36 4.txt
+-rw-r--r--. 1 ec2-user ec2-user 191 Dec  3 15:37 5.txt
+-rw-r--r--. 1 ec2-user ec2-user 220 Dec  3 15:38 6.txt
+-rw-r--r--. 1 ec2-user ec2-user 211 Dec  3 15:38 7.txt
+-rw-r--r--. 1 ec2-user ec2-user 155 Dec  3 15:38 8.txt
+-rw-r--r--. 1 ec2-user ec2-user 158 Dec  3 15:39 9.txt
 
 === ./2606090019/answer ===
+./2606090019/answer:
 total 0
 
 === ./2606090001/answer ===
-total 0
+./2606090001/answer:
+total 56
+-rw-r--r--. 1 ec2-user ec2-user 443 Dec  3 16:00 1.txt
+-rw-r--r--. 1 ec2-user ec2-user  82 Dec  3 16:10 10.txt
+-rw-r--r--. 1 ec2-user ec2-user 170 Dec  3 16:11 11.txt
+-rw-r--r--. 1 ec2-user ec2-user 123 Dec  3 16:12 12.txt
+-rw-r--r--. 1 ec2-user ec2-user 140 Dec  3 16:13 13.txt
+-rw-r--r--. 1 ec2-user ec2-user 628 Dec  3 16:14 14.txt
+-rw-r--r--. 1 ec2-user ec2-user  45 Dec  3 16:02 2.txt
+-rw-r--r--. 1 ec2-user ec2-user  72 Dec  3 16:03 3.txt
+-rw-r--r--. 1 ec2-user ec2-user 250 Dec  3 16:05 4.txt
+-rw-r--r--. 1 ec2-user ec2-user 109 Dec  3 16:06 5.txt
+-rw-r--r--. 1 ec2-user ec2-user 133 Dec  3 16:07 6.txt
+-rw-r--r--. 1 ec2-user ec2-user 114 Dec  3 16:08 7.txt
+-rw-r--r--. 1 ec2-user ec2-user  95 Dec  3 16:09 8.txt
+-rw-r--r--. 1 ec2-user ec2-user  98 Dec  3 16:09 9.txt
 
 === ./2606090022/answer ===
+./2606090022/answer:
 total 0
 
 === ./22060008/answer ===
+./22060008/answer:
 total 0
 
 === ./2606090003/answer ===
+./2606090003/answer:
 total 0
 
 === ./2606090005/answer ===
+./2606090005/answer:
 total 0
 
 === ./2606090021/answer ===
+./2606090021/answer:
 total 0
 
 === ./2606090008/answer ===
-total 40
+./2606090008/answer:
+total 48
 -rw-r--r--. 1 ec2-user ec2-user  6 Nov 12 13:58 1.txt
 -rw-r--r--. 1 ec2-user ec2-user 34 Nov 12 15:55 10.txt
+-rw-r--r--. 1 ec2-user ec2-user 40 Nov 26 15:14 11.txt
+-rw-r--r--. 1 ec2-user ec2-user 53 Nov 26 15:33 12.txt
 -rw-r--r--. 1 ec2-user ec2-user 24 Nov 12 14:14 2.txt
 -rw-r--r--. 1 ec2-user ec2-user 22 Nov 12 14:17 3.txt
 -rw-r--r--. 1 ec2-user ec2-user 50 Nov 12 14:21 4.txt
@@ -87,4 +138,26 @@ total 40
 -rw-r--r--. 1 ec2-user ec2-user 41 Nov 12 14:55 7.txt
 -rw-r--r--. 1 ec2-user ec2-user 32 Nov 12 15:16 8.txt
 -rw-r--r--. 1 ec2-user ec2-user 52 Nov 12 15:32 9.txt
+
+=== ./{2606090002}/answer ===
+./{2606090002}/answer:
+total 56
+-rw-r--r--. 1 ec2-user ec2-user 617 Dec  3 16:03 1.txt
+-rw-r--r--. 1 ec2-user ec2-user 304 Dec  3 16:03 10.txt
+-rw-r--r--. 1 ec2-user ec2-user 243 Dec  3 16:03 11.txt
+-rw-r--r--. 1 ec2-user ec2-user 277 Dec  3 16:03 12.txt
+-rw-r--r--. 1 ec2-user ec2-user 242 Dec  3 16:03 13.txt
+-rw-r--r--. 1 ec2-user ec2-user 620 Dec  3 16:03 14.txt
+-rw-r--r--. 1 ec2-user ec2-user 454 Dec  3 16:03 2.txt
+-rw-r--r--. 1 ec2-user ec2-user 137 Dec  3 16:03 3.txt
+-rw-r--r--. 1 ec2-user ec2-user 358 Dec  3 16:03 4.txt
+-rw-r--r--. 1 ec2-user ec2-user 176 Dec  3 16:03 5.txt
+-rw-r--r--. 1 ec2-user ec2-user 225 Dec  3 16:03 6.txt
+-rw-r--r--. 1 ec2-user ec2-user 359 Dec  3 16:03 7.txt
+-rw-r--r--. 1 ec2-user ec2-user 162 Dec  3 16:03 8.txt
+-rw-r--r--. 1 ec2-user ec2-user 161 Dec  3 16:03 9.txt
+
+=== ./{2606090011}/answer ===
+./{2606090011}/answer:
+total 0
 

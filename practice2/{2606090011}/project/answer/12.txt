@@ -1,0 +1,9 @@
+【問題12】
+project/src内の.pyファイルをfindで探し、xargsに渡して各ファイルの行数をwc -lで表示する。
+
+【実行コマンド】
+find project/src -type f -name "*.py" -print0 | xargs -0 wc -l
+
+【実行結果】
+  3 project/src/main.py
+  3 project/src

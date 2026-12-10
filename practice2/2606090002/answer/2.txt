@@ -1,0 +1,8 @@
+【問題2】ファイル名の変更
+
+実行コマンド：
+mv project/src/test.py project/src/test_main.py
+ls project/src
+
+実行結果：
+main.py  test_main.py  util.py

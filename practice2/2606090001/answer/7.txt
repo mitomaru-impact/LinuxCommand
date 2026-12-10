@@ -1,0 +1,5 @@
+実行コマンド
+grep -rl "TODO" project/src
+出力結果
+project/src/main.py
+project/src/util.py

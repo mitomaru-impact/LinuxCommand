@@ -1,0 +1,4 @@
+find project/tmp -type f -name "*.log" -empty -delete
+ls project/tmp
+出力結果
+big.dat  c.log  small.dat

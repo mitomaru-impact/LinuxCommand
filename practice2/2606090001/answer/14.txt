@@ -1,0 +1,5 @@
+実行コマンド
+for f in project/src/*.py; do cp "$f" "$f.bak"; done
+ls project/src
+出力結果
+main.py  main.py.bak  test_main.py  test_main.py.bak  util.py  util.py.bak

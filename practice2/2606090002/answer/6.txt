@@ -1,0 +1,8 @@
+【問題6】TODOを含む行の検索
+
+実行コマンド：
+grep -rn "TODO" project/src
+
+実行結果：
+project/src/main.py:3:# TODO: fix bug
+project/src/util.py:1:# TODO: refactor

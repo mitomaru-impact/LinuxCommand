@@ -1,0 +1,12 @@
+【問題3】
+project/docs/readme.txt へのシンボリックリンク readme_link を現在のディレクトリに作成し、リンク先を確認する。さらに、リンク経由で中身を表示する。
+
+【実行コマンド】
+ln -s project/docs/readme.txt readme_link
+ls -l readme_link
+cat readme_link
+
+【実行結果】
+lrwxrwxrwx. 1 ec2-user ec2-user 23 Dec  3 15:52 readme_link -> project/docs/readme.txt
+Hello World
+Linux is fun

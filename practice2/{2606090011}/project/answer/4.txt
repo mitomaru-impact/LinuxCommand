@@ -1,0 +1,8 @@
+【問題4】
+project/tmp から、サイズが50KBより大きいファイルを検索する。
+
+【実行コマンド】
+find project/tmp -type f -size +50k
+
+【実行結果】
+project/tmp/big.dat

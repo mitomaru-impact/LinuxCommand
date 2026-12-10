@@ -1,0 +1,16 @@
+【問題11】
+存在しないディレクトリnothingをlsして、エラーメッセージだけをerror.txtに保存する。続けて、ls projectの通常出力とエラー（ls nothing）をまとめてall.txtに保存する。
+
+【実行コマンド】
+ls nothing 2> error.txt
+{ ls project; ls nothing; } > all.txt 2>&1
+cat error.txt
+cat all.txt
+
+【実行結果】
+ls: cannot access 'nothing': No such file or directory
+answer
+docs
+src
+tmp
+ls: cannot access 'nothing': No such file or directory

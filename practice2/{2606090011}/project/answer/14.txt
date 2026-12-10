@@ -1,0 +1,15 @@
+【問題14】
+forループを使って、project/src内のすべての.pyファイルを.bakを付けた名前でコピーする。
+
+【実行コマンド】
+for file in project/src/*.py; do cp "$file" "$file.bak"; done
+ls -l project/src
+
+【実行結果】
+total 24
+-rw-r--r--. 1 ec2-user ec2-user 41 Dec  3 15:50 main.py
+-rw-r--r--. 1 ec2-user ec2-user 41 Dec  3 15:58 main.py.bak
+-rw-r--r--. 1 ec2-user ec2-user 14 Dec  3 15:50 test_main.py
+-rw-r--r--. 1 ec2-user ec2-user 14 Dec  3 15:58 test_main.py.bak
+-rw-r--r--. 1 ec2-user ec2-user 49 Dec  3 15:50 util.py
+-rw-r--r--. 1 ec2-user ec2-user 49 Dec  3 15:58 util.py.bak
